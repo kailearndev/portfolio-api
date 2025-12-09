@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  api:
+    container_name: portfolio_api
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3222:3222"
+    environment:
+      NODE_ENV: production
+    volumes:
+      - ./prisma/dev.db:/app/prisma/dev.db     # Keep SQLite DB persistent
+    restart: always
