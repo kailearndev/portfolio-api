@@ -1,5 +1,5 @@
-import { prisma } from "@/lib/prisma";
-import { User } from "@prisma/client";
+import { prisma } from "@/lib/prisma.js";
+import { User } from "@/prisma/client.js";
 
 const getUser = async () => {
   const user = await prisma.user.findFirst({

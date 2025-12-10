@@ -1,4 +1,4 @@
-import userRoutes from "@/routes/user.routes";
+import userRoutes from "@/routes/user.routes.js";
 import "dotenv/config";
 import express from "express";
 

@@ -1,4 +1,4 @@
-import { UserService } from "@/services/user.service";
+import { UserService } from "@/services/user.service.js";
 import { Request, Response } from "express";
 
 // Get User Controller//

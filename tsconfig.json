@@ -1,8 +1,10 @@
 {
+      "extends": "@tsconfig/recommended/tsconfig.json",
+
   "compilerOptions": {
-    "module": "ESNext",
-    "moduleResolution": "node",
-    "target": "ES2023",
+    "module": "NodeNext",
+"moduleResolution": "NodeNext",
+    "target": "ES2020",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
@@ -10,11 +12,10 @@
     "baseUrl": "./",
     "paths": {
       "@/*": ["src/*"],
-      "@prisma/*": ["generated/prisma/*"]
+      "@/prisma/*": ["generated/prisma/*"]
     },
-      
   },
-    "ts-node": {
-          "require": ["tsconfig-paths/register"]
-    },
-}
+ 
+  "include": ["src", "prisma.config.ts", "generated/prisma"],
+
+} 
