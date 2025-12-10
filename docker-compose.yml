@@ -1,8 +1,9 @@
-version: "3.9"
 
 services:
   api:
     container_name: portfolio_api
+    env_file:
+      - .env
     build:
       context: .
       dockerfile: Dockerfile
@@ -13,3 +14,6 @@ services:
     volumes:
       - ./prisma/dev.db:/app/prisma/dev.db     # Keep SQLite DB persistent
     restart: always
+    command: sh -c "npx prisma migrate dev && node dist/src/app.js"
+
+
