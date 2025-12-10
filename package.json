@@ -16,7 +16,6 @@
   "keywords": ["portfolio", "api", "typescript", "express", "prisma"],
   "author": "kai-dev",
   "license": "ISC",
-  "packageManager": "pnpm@10.22.0",
   "dependencies": {
     "@prisma/adapter-better-sqlite3": "^7.1.0",
     "@prisma/client": "^7.1.0",
